@@ -1,6 +1,6 @@
 {
   "name": "PEPreview",
   "description": "preview testnet stake pool",
-  "ticker": "PE",
+  "ticker": "PEPT",
   "homepage": "https://raw.githubusercontent.com/joelvanderhoof/test-pool-metadata/main/poolMetaData.json"
 }
